@@ -1,0 +1,8 @@
+numpy
+pyyaml
+Pillow
+pandas
+pyinstaller
+python3-tk
+PyAutoGUI
+#python3-pil python3-pil.imagetk
